@@ -1,4 +1,3 @@
-Welcome to the gamekit wiki!
+Welcome to the gamekit wiki!  
 
-Root Signature Layouts
-Descriptor Table Layouts
+[Root Signature Layouts](https://github.com/TreePuncher/gamekit/wiki/Root-Signature-Layouts)
