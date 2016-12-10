@@ -5,8 +5,16 @@ Root Signature DeferredPass::FillRTRig:
     - 2. (DFRP_TextureConstants)   Constant Buffer View - All
     - 3. (DFRP_AnimationResources) Constant Buffer View - Vertex Shader Only
     - 4. (DFRP_Textures)           Shader Resource View - Pixel Shader Only
-    Users: Shadow Map Pass, DrawGUI
+    Users: DoDeferredPass
 
+
+Root Signature DeferredPass::ShadingRTSig: 
+
+    - 0. (DSRP_DescriptorTable)    Descriptor Table - All
+        + 0 - 5. (unnamed) Shader Resource View     - All
+        + 6.     (unnamed) Unordered Access View    - All
+        + 7 - 8. (unnamed) Constant Buffer View     - All
+    Users: ShadeDeferredPass
 
 Root Signature RS2UAVs4SRVs4CBs: 
 
