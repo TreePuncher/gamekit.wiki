@@ -42,7 +42,7 @@ Root Signature RS4CBVs_SO
     - 0. (unnamed) Descriptor Table - All 
         + 0 - 1.  (unnamed) Unordered Access Views - All 
         + 4 - 7.  (unnamed) Shader Resource Views  - All 
-        + 8 - 11. (unnamed) Constant Buffer Views - All 
+        + 8 - 11. (unnamed) Constant Buffer Views  - All 
     - 1. (unnamed) Constant Buffer View - All    
     - 2. (unnamed) Constant Buffer View - All 
     - 3. (unnamed) Constant Buffer View - All 
